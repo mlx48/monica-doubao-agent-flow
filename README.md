@@ -59,6 +59,8 @@ https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/SKILL.md
 https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/automation.md
 https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/handoff-templates.md
 https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/model-catalog.md
+raw 域名打不开时换 jsDelivr 镜像，把 SKILL.md 换成上面的同名路径即可：
+https://cdn.jsdelivr.net/gh/mlx48/monica-doubao-agent-flow@main/SKILL.md
 
 读完按以下分工执行：
 1. 分工：Monica 当大脑出方案、写全部代码与成稿、做复核；我（豆包）当手脚，只负责把 Monica 产出录入落盘、自检、核验、发布和回喂，不自行改写实现代码。
