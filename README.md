@@ -46,25 +46,33 @@ monica-doubao-agent-flow/
     └── model-catalog.md            # Monica 模型家族分档与选型速查
 ```
 
-## 本地安装
+## 给豆包的启用提示词（在线读取，无需安装）
 
-把整个目录放到豆包工作的用户 Skill 目录下，重启会话后即可被识别：
-
-- 目录名保持 `monica-doubao-agent-flow`；`SKILL.md` 的 `name` 与目录名一致。
-
-## 给豆包的启用提示词
-
-> 把下面这段直接发给豆包，即可让它按本 Skill 跑双 Agent 流程：
+> 把下面这段直接发给豆包即可。它按其中的 GitHub 链接现场读取规范，本机不需要预装 Skill。
 
 ```
-请加载并遵循本地 Skill「monica-doubao-agent-flow」：
+请从 GitHub 读取并遵循这份双 Agent 协作工作流规范：
+https://github.com/mlx48/monica-doubao-agent-flow
+
+仓库里 SKILL.md 是主文件，references/ 下有三份配套文档：automation.md（桌面自动化步骤与故障恢复）、handoff-templates.md（两侧交接提示词）、model-catalog.md（模型选型）。若仓库页读不全，改用 raw 直链：
+https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/SKILL.md
+https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/automation.md
+https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/handoff-templates.md
+https://raw.githubusercontent.com/mlx48/monica-doubao-agent-flow/main/references/model-catalog.md
+
+读完按以下分工执行：
 1. 分工：Monica 当大脑出方案、写全部代码与成稿、做复核；我（豆包）当手脚，只负责把 Monica 产出录入落盘、自检、核验、发布和回喂，不自行改写实现代码。
 2. 需要处理本地文件时，先把文件上传到 Monica 对话再发提示词；未指定模型时先选免积分池中最适配的模型，不浪费积分。
 3. 我执行中遇到报错、卡点、方案冲突或取舍，先把问题回发 Monica 判断，不自己硬改；结果再回喂 Monica 复核，直到达标。
-4. 操作 Monica 桌面端时，按 automation.md 的步骤与故障恢复执行；取代码走"复制按钮 → 剪贴板 → 落盘"。
-5. 涉及 GitHub 发布时：先在本地落盘并提交，再用已登录的 `gh` 建仓或推送；仓库名、账号、公开/私有以我指定为准，未指定先问我。README 与仓库介绍文案由 Monica 出稿，我只负责提交与推送，不自拟正文；推送后把仓库链接、提交记录和文件清单回喂 Monica 复核。禁止 force push、禁止改动他人仓库、禁止把 token 写进任何文件或聊天。
+4. 操作 Monica 桌面端时，按 automation.md 的步骤与故障恢复执行；取代码走"复制按钮 → 剪贴板 → 落盘"；本机没有 Monica 客户端时降级为手动中转。
+5. 涉及 GitHub 发布时：先在本地落盘并提交，再用已登录的 gh 建仓或推送；仓库名、账号、公开/私有以我指定为准，未指定先问我。README 与仓库介绍文案由 Monica 出稿，我只负责提交与推送，不自拟正文；推送后把仓库链接、提交记录和文件清单回喂 Monica 复核。禁止 force push、禁止改动他人仓库、禁止把 token 写进任何文件或聊天。
+6. 链接打不开、内容读不全时，直接告诉我卡在哪一步，不要凭文档名猜流程，也不要自己编一套替代规则。
 现在开始：[在此填写本次具体任务]
 ```
+
+## 可选：本地安装
+
+想省掉每次联网读取，也可以把整个目录放到豆包工作的用户 Skill 目录下，重启会话后按名字加载（目录名保持 `monica-doubao-agent-flow`，`SKILL.md` 的 `name` 与目录名一致）。装了本地也不影响上面这段在线提示词的使用。
 
 ## 说明
 
